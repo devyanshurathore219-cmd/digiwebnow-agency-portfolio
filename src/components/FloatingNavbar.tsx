@@ -181,7 +181,7 @@ export const FloatingNavbar: React.FC<FloatingNavbarProps> = ({
       return;
     }
 
-    // If currently on a sub-route (e.g. #/contact or #/admin), reset hash to return to main portfolio
+    // If currently on a sub-route (e.g. #/contact), reset hash to return to main portfolio
     if (window.location.hash.startsWith('#/')) {
       window.location.hash = '';
       setTimeout(() => {
