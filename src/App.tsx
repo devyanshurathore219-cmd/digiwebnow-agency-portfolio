@@ -9,14 +9,12 @@ import { ServicesSection } from './components/ServicesSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { ContactButton } from './components/ContactButton';
 import { ContactPage } from './components/ContactPage';
-import { AdminPortal } from './components/AdminPortal';
 import { FadeIn } from './components/FadeIn';
-import { Mail, Phone, Instagram, ArrowUpRight, Lock } from 'lucide-react';
+import { Mail, Phone, Instagram, ArrowUpRight } from 'lucide-react';
 
 /*
   Hash routing for static hosting:
   #/contact -> Contact Page
-  #/admin, #/owner -> Private Owner/Admin Leads & Excel Portal
 */
 const readRoute = () =>
   window.location.hash.startsWith('#/') ? window.location.hash.slice(2) : '';
@@ -54,10 +52,6 @@ export const App: React.FC = () => {
         <ContactPage onBack={closePage} />
       </div>
     );
-  }
-
-  if (route === 'admin' || route === 'owner') {
-    return <AdminPortal onBack={closePage} />;
   }
 
   return (
@@ -135,14 +129,6 @@ export const App: React.FC = () => {
         <div className="mt-10 pt-8 border-t border-[#D7E2EA]/10 w-full max-w-6xl flex flex-col sm:flex-row items-center justify-between text-xs text-[#D7E2EA]/50 uppercase tracking-widest gap-4">
           <div className="flex items-center gap-2">
             <span>&copy; {new Date().getFullYear()} DigiWebNow &bull; Custom Web Engineering.</span>
-            {/* Subtle owner access icon */}
-            <a
-              href="#/admin"
-              className="text-white/10 hover:text-[#00f2fe] p-1 transition-colors"
-              title="Owner Hub"
-            >
-              <Lock className="h-3 w-3" />
-            </a>
           </div>
 
           <div className="flex flex-wrap gap-6">
