@@ -7,7 +7,6 @@ import {
   CheckCircle,
   AlertCircle,
   Send,
-  Lock,
 } from 'lucide-react';
 import {
   saveContactSubmission,
@@ -427,19 +426,10 @@ export const ContactPage: React.FC<{ onBack: () => void }> = ({ onBack }) => {
               </a>
             </div>
 
-            <div className="flex items-center gap-4 text-center sm:text-right">
+            <div className="text-center sm:text-right">
               <p className="text-xs text-white/40">
                 &copy; {new Date().getFullYear()} DigiWebNow.
               </p>
-              {/* Discrete Owner Portal Access */}
-              <a
-                href="#/admin"
-                className="inline-flex items-center gap-1 text-[11px] text-white/20 hover:text-[#00f2fe] transition-colors"
-                title="Owner Hub"
-              >
-                <Lock className="h-3 w-3" />
-                <span>Owner</span>
-              </a>
             </div>
           </div>
         </footer>
